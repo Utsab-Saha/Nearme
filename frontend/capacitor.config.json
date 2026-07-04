@@ -1,0 +1,17 @@
+{
+  "appId": "com.superx.dating",
+  "appName": "Near Me",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "BackgroundGeolocation": {
+      "backgroundMessage":         "Near Me is finding people around you",
+      "backgroundTitle":           "Near Me",
+      "requestPermissions":        true,
+      "stale":                     false,
+      "distanceFilter":            50
+    }
+  }
+}

@@ -1,0 +1,4 @@
+.env
+node_modules
+SETUP.md
+package-lock.json

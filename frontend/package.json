@@ -1,0 +1,22 @@
+{
+  "name": "nearme-frontend",
+  "version": "1.0.0",
+  "description": "Near Me App Frontend",
+  "scripts": {
+    "cap:init":    "npx cap init 'Near Me com.nearme.dating --web-dir .",
+    "cap:android": "npx cap add android",
+    "cap:ios":     "npx cap add ios",
+    "cap:sync":    "npx cap sync",
+    "cap:run:android": "npx cap run android",
+    "cap:run:ios":     "npx cap run ios"
+  },
+  "dependencies": {
+    "@capacitor/core":    "5.7.4",
+    "@capacitor/android": "5.7.4",
+    "@capacitor/ios":     "5.7.4",
+    "@capacitor-community/background-geolocation": "^1.2.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "5.7.4"
+  }
+}
